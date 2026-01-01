@@ -1,0 +1,17 @@
+# Azure OpenAI Service Configuration
+# ご自身のAzure OpenAI環境に合わせて、以下の値を設定してください。
+
+# --- Azure OpenAI リソース設定 ---
+# 実際に使用する Azure リソース名 (https://<これ>.openai.azure.com/)
+AZURE_OPENAI_RESOURCE_NAME=""
+
+# --- モデルデプロイメント設定 ---
+# Azure AI Studio で作成したデプロイ名
+AZURE_OPENAI_DEPLOYMENT=""
+
+# APIバージョン 
+AZURE_OPENAI_API_VERSION=""
+
+# --- アプリケーション設定 ---
+# 最大トークン数 (スライダー等の上限や表示に使用)
+MAX_TOKEN=
